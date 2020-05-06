@@ -1,1 +1,1 @@
-Welcome to the open-source-programs-web wiki!
+Welcome to the Open Source Programs wiki!
