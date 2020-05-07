@@ -4,6 +4,16 @@ I plan to work on the backend and frontend of Open Source Programs in this GSoC 
 I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I have a keen interest in Software Development, with a background of UI/UX and Graphic Design. My hobbies are listening to music, watching movies and web-series. Open Source contributions have helped me learn a lot.
 ## Profile Links
 [GitHub](https://github.com/bismitaguha) | [LinkedIn](https://www.linkedin.com/in/bismita25/) | [Medium](https://medium.com/@bguha) | [IMG team](https://internet.channeli.in/maintainer_site/team/biscuit/)
+## Work Hours
+| Day        | Hours (IST=UTC+5:30) | Meetings              | Tools       |
+|:---------- |:--------------------:|:---------------------:|:-----------:|
+| Monday     | 2pm-4pm, 10pm-2am    | Team Building         | Zulip, Meet |
+| Tuesday    | 2pm-4pm, 10pm-2am    | Weekly Meeting        | Zulip, Meet |
+| Wednesday  | 2pm-4pm, 10pm-2am    | --                    | Zulip       |
+| Thursday   | 2pm-4pm, 10pm-2am    | --                    | Zulip       |
+| Friday     | 2pm-4pm, 10pm-2am    | Weekly 1:1 with May   | Zulip, Meet |
+| Saturday   | 2pm-4pm, 10pm-2am    | Weekly 1:1 with Monal | Zulip, Meet |
+| Sunday     | 6pm-8pm              | --                    | Zulip       |
 ## Weekly Status Report for Week X
 ### What have you accomplished this week (list specific items accomplished)?
 ### What issues or roadblocks have you encountered this week?
