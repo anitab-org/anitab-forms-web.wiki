@@ -6,14 +6,14 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 [GitHub](https://github.com/bismitaguha) | [LinkedIn](https://www.linkedin.com/in/bismita25/) | [Medium](https://medium.com/@bguha) | [IMG team](https://internet.channeli.in/maintainer_site/team/biscuit/)
 ## Work Hours
 | Day        | Hours (IST=UTC+5:30) | Meetings              | Tools       |
-|:---------- |:--------------------:|:---------------------:|:-----------:|
-| Monday     | 2pm-4pm, 10pm-2am    | Team Building         | Zulip, Meet |
-| Tuesday    | 2pm-4pm, 10pm-2am    | Weekly Meeting        | Zulip, Meet |
-| Wednesday  | 2pm-4pm, 10pm-2am    | --                    | Zulip       |
-| Thursday   | 2pm-4pm, 10pm-2am    | --                    | Zulip       |
-| Friday     | 2pm-4pm, 10pm-2am    | Weekly 1:1 with May   | Zulip, Meet |
-| Saturday   | 2pm-4pm, 10pm-2am    | Weekly 1:1 with Monal | Zulip, Meet |
-| Sunday     | 6pm-8pm              | --                    | Zulip       |
+|:---------- |:--------------------|:---------------------:|:-----------:|
+| Monday     | 2pm-5pm, 10pm-2am<br>8:30pm-9:30pm| --<br>Team Building| Zulip<br>Meet |
+| Tuesday    | 2pm-5pm, 10pm-2am<br>8:30pm-9:30pm| --<br>Weekly Meeting| Zulip<br>Meet |
+| Wednesday  | 2pm-5pm, 10pm-2am    | --                    | Zulip       |
+| Thursday   | 2pm-5pm, 10pm-2am    | --                    | Zulip       |
+| Friday     | 2pm-5pm, 10pm-2am<br>7:30pm-8:30pm    | --<br>Weekly 1:1 with May   | Zulip<br>Meet |
+| Saturday   | 2pm-5pm, 10pm-2am<br>7:30pm-8pm    | --<br>Weekly 1:1 with Monal | Zulip<br> Meet |
+| Sunday     | 5pm-8pm, 10pm-12am    | --                    | Zulip       |
 ## Weekly Status Report for Week X
 ### What have you accomplished this week (list specific items accomplished)?
 ### What issues or roadblocks have you encountered this week?
