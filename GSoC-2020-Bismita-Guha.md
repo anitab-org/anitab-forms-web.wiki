@@ -3,7 +3,7 @@ I plan to work on the backend and frontend of Open Source Programs in this GSoC 
 ## Short Bio
 I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I have a keen interest in Software Development, with a background of UI/UX and Graphic Design. My hobbies are swimming, listening to music, watching movies and web-series. Open Source contributions have helped me learn a lot.
 ## Profile Links
-[GitHub](https://github.com/bismitaguha) | [LinkedIn](https://www.linkedin.com/in/bismita25/) | [Medium](https://medium.com/@bguha) | [IMG team](https://internet.channeli.in/maintainer_site/team/biscuit/)
+[GitHub](https://github.com/bismitaguha) | [LinkedIn](https://www.linkedin.com/in/bismita25/) | [Medium](https://medium.com/@bguha) | [IMG team](https://internet.channeli.in/maintainer_site/team/biscuit/) | [Resume](https://drive.google.com/file/d/1TYleyEbU-DLI1zzl6c5qpBEI0x-tfr5c/view?usp=sharing)
 ## Work Hours
 | Day        | Hours (IST=UTC+5:30) | Meetings              | Tools       |
 |:---------- |:--------------------|:---------------------:|:-----------:|
