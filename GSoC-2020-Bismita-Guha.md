@@ -32,7 +32,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Blog post for Week 1:** [Intro Blog - Draft](https://medium.com/@bguha/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
 
 ### Weekly Status Report for Week 2
-- **What have you accomplished this week (list specific items accomplished)?**
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Completed Intro Blog<br><br>
 - **What issues or roadblocks have you encountered this week?**
 - **Have they been resolved, and if so, how?**
 - **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
