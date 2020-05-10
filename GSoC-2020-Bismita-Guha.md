@@ -3,7 +3,7 @@ I plan to work on the backend and frontend of Open Source Programs in this GSoC 
 ## Short Bio
 I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I have a keen interest in Software Development, with a background of UI/UX and Graphic Design. My hobbies are swimming, listening to music, watching movies and web-series. Open Source contributions have helped me learn a lot.
 ## Profile Links
-[GitHub](https://github.com/bismitaguha) | [LinkedIn](https://www.linkedin.com/in/bismita25/) | [Medium](https://medium.com/@bguha) | [IMG, IITR team](https://internet.channeli.in/maintainer_site/team/biscuit/) | [Resume](https://drive.google.com/file/d/1TYleyEbU-DLI1zzl6c5qpBEI0x-tfr5c/view?usp=sharing) | [Proposal](https://drive.google.com/file/d/1OG7Ohx3kxZL7o8yM32OlsYtWluuHcmj7/view?usp=sharing) | [Intro Blog](https://medium.com/@bguha/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
+[GitHub](https://github.com/bismitaguha) | [LinkedIn](https://www.linkedin.com/in/bismita25/) | [Medium](https://medium.com/@bguha) | [IMG, IITR team](https://internet.channeli.in/maintainer_site/team/biscuit/) | [Resume](https://drive.google.com/file/d/1TYleyEbU-DLI1zzl6c5qpBEI0x-tfr5c/view?usp=sharing) | [Proposal](https://drive.google.com/file/d/1OG7Ohx3kxZL7o8yM32OlsYtWluuHcmj7/view?usp=sharing) | [Intro Blog](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
 ## Tech Stack
 - Django
 - Django REST Framework
@@ -29,7 +29,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Is further assistance necessary to resolve existing issues?**<br><br>No.<br><br>
 - **What do you plan to accomplish next week?**<br><br>1. Finalize the Database structure, Entity Relations, application workflow and wireframes<br>2. Continue working on the Intro blog<br><br>
 - **How does your progress compare to your project schedule?**<br><br>Done.<br><br>
-- **Blog post for Week 1:** [Intro Blog](https://medium.com/@bguha/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
+- **Blog post for Week 1:** [Intro Blog - Draft](https://medium.com/@bguha/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
 
 ### Weekly Status Report for Week 2
 - **What have you accomplished this week (list specific items accomplished)?**
@@ -39,4 +39,4 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Is further assistance necessary to resolve existing issues?**
 - **What do you plan to accomplish next week?**
 - **How does your progress compare to your project schedule?**
-- **Blog post for Week 2:**
+- **Blog post for Week 2:** [Intro Blog - Published](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210)
