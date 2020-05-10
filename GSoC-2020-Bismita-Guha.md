@@ -1,9 +1,15 @@
 # Bismita Guha
-I plan to work on the backend and frontend of Open Source Programs in this GSoC period. My mentors are [May](https://github.com/mayburgos) and [Monal Shadi](https://github.com/Monal5031).
+I plan to work on the backend and frontend of Open Source Programs in this GSoC period. My mentors are [Maybelline Burgos](https://github.com/mayburgos) and [Monal Shadi](https://github.com/Monal5031). Checkout the [backend repo](https://github.com/anitab-org/open-source-programs-backend).
 ## Short Bio
 I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I have a keen interest in Software Development, with a background of UI/UX and Graphic Design. My hobbies are swimming, listening to music, watching movies and web-series. Open Source contributions have helped me learn a lot.
 ## Profile Links
 [GitHub](https://github.com/bismitaguha) | [LinkedIn](https://www.linkedin.com/in/bismita25/) | [Medium](https://medium.com/@bguha) | [IMG, IITR team](https://internet.channeli.in/maintainer_site/team/biscuit/) | [Resume](https://drive.google.com/file/d/1TYleyEbU-DLI1zzl6c5qpBEI0x-tfr5c/view?usp=sharing) | [Proposal](https://drive.google.com/file/d/1OG7Ohx3kxZL7o8yM32OlsYtWluuHcmj7/view?usp=sharing) | [Intro Blog](https://medium.com/@bguha/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
+## Tech Stack
+- Django
+- Django REST Framework
+- ReactJS
+- Redux
+- PostgreSQL
 ## Work Hours
 | Day        | Hours (IST=UTC+5:30) | Meetings              | Tools       |
 |:---------- |:--------------------|:---------------------:|:-----------:|
@@ -16,14 +22,15 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 | Sunday     | 5pm-8pm, 10pm-12am    | --                    | Zulip       |
 ## Community Bonding Period (May 4, 2020 - May 31, 2020)
 ### Weekly Status Report for Week 1
-- **What have you accomplished this week (list specific items accomplished)?**<br>1. Setup and Updated Wiki<br>2. Setup ZenHub for tracking progress<br>3. Cloned repository and setup locally<br>4. Had a 1:1 Meeting with May<br><br>
-- **What issues or roadblocks have you encountered this week?**<br>1. Remained in bed rest for first 3 days of the week<br><br>
-- **Have they been resolved, and if so, how?**<br>1. Caught up with editing the Wiki, starting the Blog Post and setting up the repository remotely.<br><br>
-- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>None exist currently.
-- **Is further assistance necessary to resolve existing issues?**
-- **What do you plan to accomplish next week?**<br>1. Finalize the Database structure, Entity Relations, application workflow and wireframes<br>2. Continue working on the Intro blog<br><br>
-- **How does your progress compare to your project schedule?**
-- **Blog post for Week 1:**
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Setup and Updated Wiki<br>2. Setup ZenHub for tracking progress<br>3. Cloned repository and setup locally<br>4. Had a 1:1 Meeting with May<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br>1. Remained in bed rest for first 3 days of the week<br><br>
+- **Have they been resolved, and if so, how?**<br><br>1. Caught up with editing the Wiki, starting the Blog Post and setting up the repository remotely.<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>None exist currently.<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>No.<br><br>
+- **What do you plan to accomplish next week?**<br><br>1. Finalize the Database structure, Entity Relations, application workflow and wireframes<br>2. Continue working on the Intro blog<br><br>
+- **How does your progress compare to your project schedule?**<br><br>Done.<br><br>
+- **Blog post for Week 1:** [Intro Blog](https://medium.com/@bguha/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
+
 ### Weekly Status Report for Week 2
 - **What have you accomplished this week (list specific items accomplished)?**
 - **What issues or roadblocks have you encountered this week?**
