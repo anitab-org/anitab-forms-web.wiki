@@ -22,7 +22,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 | Sunday     | 5pm-8pm, 10pm-12am    | --                    | Zulip       |
 ## Community Bonding Period (May 4, 2020 - May 31, 2020)
 ### Weekly Status Report for Week 1
-- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Setup and Updated Wiki<br>2. Setup ZenHub for tracking progress<br>3. Cloned repository and setup locally<br>4. Had a 1:1 Meeting with May<br>5. Read about JWT auth and tried its implementation<br><br>
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Setup and Updated Wiki<br>2. Setup ZenHub for tracking progress<br>3. Cloned repository and setup locally<br>4. Had a 1:1 Meeting with May<br>5. Had a 1:1 Meeting with Monal.<br>6. Read about JWT auth and tried its implementation<br><br>
 - **What issues or roadblocks have you encountered this week?**<br><br>1. Remained in bed rest for first 3 days of the week<br><br>
 - **Have they been resolved, and if so, how?**<br><br>1. Caught up with editing the Wiki, starting the Blog Post and setting up the repository remotely.<br><br>
 - **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>None exist currently.<br><br>
@@ -32,7 +32,8 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Blog post for Week 1:** [Intro Blog - Draft](https://medium.com/@bguha/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
 
 ### Weekly Status Report for Week 2
-- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Completed Intro Blog<br><br>
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Completed Intro Blog. Do give it a read [here](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210).
+<br><br>
 - **What issues or roadblocks have you encountered this week?**
 - **Have they been resolved, and if so, how?**
 - **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
