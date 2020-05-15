@@ -30,7 +30,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **What do you plan to accomplish next week?**<br><br>1. Finalize the Database structure, Entity Relations, application workflow and wireframes<br>2. Continue working on the Intro blog<br><br>
 - **How does your progress compare to your project schedule?**<br><br>Done.<br><br>
 - **Blog post for Week 1:** [Intro Blog - Draft](https://medium.com/@bguha/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
-
+## 
 ### Weekly Status Report for Week 2
 - **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Completed Intro Blog. Do give it a read [here](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210).<br>2. Attended Team Building session with May and Monal.<br>3. Had Team Meeting with May and Monal to discuss backend architecture.
 <br><br>
@@ -42,3 +42,14 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 <br><br>
 - **How does your progress compare to your project schedule?**
 - **Blog post for Week 2:** [Intro Blog - Published](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210)
+
+## 
+### Weekly Status Report for Week 3
+- **What have you accomplished this week (list specific items accomplished)?**
+- **What issues or roadblocks have you encountered this week?**
+- **Have they been resolved, and if so, how?**
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+- **Is further assistance necessary to resolve existing issues?**
+- **What do you plan to accomplish next week?**
+- **How does your progress compare to your project schedule?**
+- **Blog post for Week 3:** --
