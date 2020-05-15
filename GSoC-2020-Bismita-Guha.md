@@ -32,12 +32,13 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Blog post for Week 1:** [Intro Blog - Draft](https://medium.com/@bguha/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) 
 
 ### Weekly Status Report for Week 2
-- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Completed Intro Blog. Do give it a read [here](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210).<br>2. Attended Team Building session with May and Monal.
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Completed Intro Blog. Do give it a read [here](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210).<br>2. Attended Team Building session with May and Monal.<br>3. Had Team Meeting with May and Monal to discuss backend architecture.
 <br><br>
 - **What issues or roadblocks have you encountered this week?**
 - **Have they been resolved, and if so, how?**
 - **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 - **Is further assistance necessary to resolve existing issues?**
-- **What do you plan to accomplish next week?**
+- **What do you plan to accomplish next week?**<br><br>1. Setup frontend and backend environments
+<br><br>
 - **How does your progress compare to your project schedule?**
 - **Blog post for Week 2:** [Intro Blog - Published](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210)
