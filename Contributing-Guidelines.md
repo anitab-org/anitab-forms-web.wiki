@@ -35,7 +35,23 @@ Now that you have setup the project, you need to search for anything to work on 
 - Once you find an **unassigned** issue which you wish to solve, comment below the issue asking whether you should work on it or not.
 - Wait for a Mentor/Admin to assign it to you and start working on it.
 ### Making a Pull Request
-_This part is under development_
+After working on an issue, adding relevant documentation and tests, you need to push your changes to your forked repository and make a pull request. You should always push your changes in a different branch (not master).
+```
+git checkout -b <new-branch-name>
+```
+Make the relevant changes and then commit with a proper message:
+```
+git add -a
+git commit -m "<your-commit-message-here>"
+```
+Now push the changes:
+```
+git push origin <new-branch-name>
+```
+Now in the GitHub repo click on New Pull Request
+![Screenshot from 2020-05-15 19-08-12](https://user-images.githubusercontent.com/43119923/82056501-af3b6480-96df-11ea-8992-29ed099ee1df.png)
+Choose the branch you pushed. Make your PR informative by adding screenshots, Issue link and descriptive details regarding what it does and then submit it.
 
+**Congratulations!** You have contributed to AnitaB.org Open Source successfully.
 
 
