@@ -38,7 +38,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Have they been resolved, and if so, how?**<br><br>None.<br><br>
 - **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>None.<br><br>
 - **Is further assistance necessary to resolve existing issues?**<br><br>None.<br><br>
-- **What do you plan to accomplish next week?**<br><br>1. Setup frontend and backend environments
+- **What do you plan to accomplish next week?**<br><br>1. Setup frontend and backend environments<br>2. Read about React/Redux and practice it's implementation.
 <br><br>
 - **How does your progress compare to your project schedule?**<br><br>On time.<br><br>
 - **Blog post for Week 2:** [Intro Blog - Published](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210)
