@@ -45,11 +45,21 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 
 ## 
 ### Weekly Status Report for Week 3
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Updated DB structure<br>2. Submitted designs for creating forms and fields.<br>3. Read ReactJS implementation.
+- **What issues or roadblocks have you encountered this week?**<br><br>Cyclone Amphan<br><br>
+- **Have they been resolved, and if so, how?**<br><br>Yes.<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>None.<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>None. <br><br>
+- **What do you plan to accomplish next week?**<br><br>1. Create UI for user/admin dashboard.<br>2. Create UI for form filling.<br><br>
+- **How does your progress compare to your project schedule?**<br><br>Done.<br><br>
+- **Blog post for Week 3:** --
+
+## 
+### Weekly Status Report for Week 4
 - **What have you accomplished this week (list specific items accomplished)?**
 - **What issues or roadblocks have you encountered this week?**
-- **Have they been resolved, and if so, how?**
 - **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 - **Is further assistance necessary to resolve existing issues?**
 - **What do you plan to accomplish next week?**
 - **How does your progress compare to your project schedule?**
-- **Blog post for Week 3:** --
+- **Blog post for Week 4:** --
