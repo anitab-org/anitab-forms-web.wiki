@@ -18,7 +18,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 | Wednesday  | 2pm-5pm, 10pm-2am    | --                    | Zulip       |
 | Thursday   | 2pm-5pm, 10pm-2am    | --                    | Zulip       |
 | Friday     | 2pm-5pm, 10pm-2am<br>7:30pm-8:30pm    | --<br>Weekly 1:1 with May   | Zulip<br>Meet |
-| Saturday   | 2pm-5pm, 10pm-2am<br>7:30pm-8pm    | --<br>Weekly 1:1 with Monal | Zulip<br> Meet |
+| Saturday   | 2pm-5pm, 10pm-2am<br>7:30pm-8pm    | --<br>Weekly 2:1 with Monal & Abha | Zulip<br> Meet |
 | Sunday     | 5pm-8pm, 10pm-12am    | --                    | Zulip       |
 ## Community Bonding Period (May 4, 2020 - May 31, 2020)
 ### Weekly Status Report for Week 1
