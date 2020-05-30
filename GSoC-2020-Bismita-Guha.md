@@ -3,7 +3,7 @@ I plan to work on the backend and frontend of Open Source Programs in this GSoC 
 ## Short Bio
 I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I have a keen interest in Software Development, with a background of UI/UX and Graphic Design. My hobbies are swimming, listening to music, watching movies and web-series. Open Source contributions have helped me learn a lot.
 ## Profile Links
-[GitHub](https://github.com/bismitaguha) | [LinkedIn](https://www.linkedin.com/in/bismita25/) | [Medium](https://medium.com/@bguha) | [IMG, IITR team](https://internet.channeli.in/maintainer_site/team/biscuit/) | [Resume](https://drive.google.com/file/d/1nooo7w4J2sWjQmhxN5Frk-GltBc8NNIM/view?usp=sharing) | [Proposal](https://drive.google.com/file/d/1OG7Ohx3kxZL7o8yM32OlsYtWluuHcmj7/view?usp=sharing) | [Intro Blog](https://medium.com/bismita-guha-gsoc20/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) | [GSoC'20-publication](https://medium.com/bismita-guha-gsoc20)
+[GitHub](https://github.com/bismitaguha) | [LinkedIn](https://www.linkedin.com/in/bismita25/) | [IMG, IITR team](https://internet.channeli.in/maintainer_site/team/biscuit/) | [Resume](https://drive.google.com/file/d/1nooo7w4J2sWjQmhxN5Frk-GltBc8NNIM/view?usp=sharing) | [Proposal](https://drive.google.com/file/d/1OG7Ohx3kxZL7o8yM32OlsYtWluuHcmj7/view?usp=sharing) | [Intro Blog](https://medium.com/anitab-org-open-source/intro-to-gsoc20-with-anitab-org-open-source-966df7922210) | [GSoC'20-publication](https://medium.com/bismita-guha-gsoc20)
 ## Tech Stack
 - Django
 - Django REST Framework
@@ -12,14 +12,15 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - PostgreSQL
 ## Work Hours
 | Day        | Hours (IST=UTC+5:30) | Meetings              | Tools       |
-|:---------- |:--------------------|:---------------------:|:-----------:|
-| Monday     | 2pm-5pm, 10pm-2am<br>8:30pm-9:30pm| --<br>Weekly Meeting| Zulip<br>Meet |
-| Tuesday    | 2pm-5pm, 10pm-2am| --| Zulip<br>Meet |
-| Wednesday  | 2pm-5pm, 10pm-2am    | --                    | Zulip       |
+|:---------- |:--------------------|:---------------------:|:------------:|
+| Monday     | 2pm-5pm, 10pm-2am<br>8:30pm-9:30pm| Scrum(11pm)<br>Weekly Meeting| Zulip<br>Meet |
+| Tuesday    | 2pm-5pm, 10pm-2am| --| Zulip |
+| Wednesday  | 2pm-5pm, 10pm-2am    | Scrum(11pm)   | Zulip       |
 | Thursday   | 2pm-5pm, 10pm-2am    | --                    | Zulip       |
-| Friday     | 2pm-5pm, 10pm-2am<br>7:30pm-8:30pm    | --<br>Weekly 1:1 with May   | Zulip<br>Meet |
-| Saturday   | 2pm-5pm, 10pm-2am<br>7:30pm-8pm    | --<br>Weekly 2:1 with Monal & Abha | Zulip<br> Meet |
+| Friday     | 2pm-5pm, 10pm-2am<br>7:30pm-8:30pm    | Scrum(11pm)<br>Weekly 1:1 with May   | Zulip<br>Meet |
+| Saturday   | 2pm-5pm, 10pm-2am<br>7:30pm-8pm    | Wiki(11pm)<br>Weekly 2:1 with Monal & Abha | Zulip<br> Meet |
 | Sunday     | 5pm-8pm, 10pm-12am    | --                    | Zulip       |
+
 ## Community Bonding Period (May 4, 2020 - May 31, 2020)
 ### Weekly Status Report for Week 1
 - **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Setup and Updated Wiki<br>2. Setup ZenHub for tracking progress<br>3. Cloned repository and setup locally<br>4. Had a 1:1 Meeting with May<br>5. Had a 1:1 Meeting with Monal.<br>6. Read about JWT auth and tried its implementation<br><br>
@@ -56,10 +57,20 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 
 ## 
 ### Weekly Status Report for Week 4
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Attended Team Meeting with May, Monal & Abha<br>2. Attended 1:1 with May<br>3. Attended 2:1 with Monal and Abha<br>4. Updated UI [#3](https://github.com/anitab-org/open-source-programs-web/issues/3), [#5](https://github.com/anitab-org/open-source-programs-web/issues/5) & [#6](https://github.com/anitab-org/open-source-programs-web/issues/6) <br>5. Finalised [DB structure](https://whimsical.com/54vvNLcoYqHzeFqEpyPAKq) <br>6. Finalised [Timeline & Deliverables](https://docs.google.com/document/d/1xl9F5kMZrKo4mNhnP0SKpk7WkQc8PLca1ym7EZMpjSc/edit?usp=sharing)<br>7. Updated Scrum Checkins & Wiki Update timings<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br>Network and power issues<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>Yes they exist but I have been able to manage time accordingly.<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>None.<br><br>
+- **What do you plan to accomplish next week?**<br><br>1. Start with setup of backend and frontend<br>2. Code the Login and User Profile <br><br>
+- **How does your progress compare to your project schedule?**<br><br>Done.<br><br>
+- **Blog post for Week 4:** --
+
+## First Coding Phase (June 1, 2020 - June 29, 2020)
+### Weekly Status Report for Week 1
 - **What have you accomplished this week (list specific items accomplished)?**
 - **What issues or roadblocks have you encountered this week?**
 - **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 - **Is further assistance necessary to resolve existing issues?**
-- **What do you plan to accomplish next week?**
+- **What do you plan to accomplish next week?** 
 - **How does your progress compare to your project schedule?**
-- **Blog post for Week 4:** --
+- **Blog post for Week 1:**
