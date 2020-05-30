@@ -19,7 +19,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 | Thursday   | 2pm-5pm, 10pm-2am    | --                    | Zulip       |
 | Friday     | 2pm-5pm, 10pm-2am<br>7:30pm-8:30pm    | Scrum(11pm)<br>Weekly 1:1 with May   | Zulip<br>Meet |
 | Saturday   | 2pm-5pm, 10pm-2am<br>7:30pm-8pm    | Wiki(11pm)<br>Weekly 2:1 with Monal & Abha | Zulip<br> Meet |
-| Sunday     | 5pm-8pm, 10pm-12am    | --                    | Zulip       |
+| Sunday     | 5pm-8pm, 10pm-12am    | Blog(10pm)             | Zulip       |
 
 ## Community Bonding Period (May 4, 2020 - May 31, 2020)
 ### Weekly Status Report for Week 1
@@ -64,6 +64,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **What do you plan to accomplish next week?**<br><br>1. Start with setup of backend and frontend<br>2. Code the Login and User Profile <br><br>
 - **How does your progress compare to your project schedule?**<br><br>Done.<br><br>
 - **Blog post for Week 4:** --
+<hr>
 
 ## First Coding Phase (June 1, 2020 - June 29, 2020)
 ### Weekly Status Report for Week 1
