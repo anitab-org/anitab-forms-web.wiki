@@ -13,8 +13,8 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 ## Work Hours
 | Day        | Hours (IST=UTC+5:30) | Meetings              | Tools       |
 |:---------- |:--------------------|:---------------------:|:-----------:|
-| Monday     | 2pm-5pm, 10pm-2am<br>8:30pm-9:30pm| --<br>Team Building| Zulip<br>Meet |
-| Tuesday    | 2pm-5pm, 10pm-2am<br>8:30pm-9:30pm| --<br>Weekly Meeting| Zulip<br>Meet |
+| Monday     | 2pm-5pm, 10pm-2am<br>8:30pm-9:30pm| --<br>Weekly Meeting| Zulip<br>Meet |
+| Tuesday    | 2pm-5pm, 10pm-2am| --| Zulip<br>Meet |
 | Wednesday  | 2pm-5pm, 10pm-2am    | --                    | Zulip       |
 | Thursday   | 2pm-5pm, 10pm-2am    | --                    | Zulip       |
 | Friday     | 2pm-5pm, 10pm-2am<br>7:30pm-8:30pm    | --<br>Weekly 1:1 with May   | Zulip<br>Meet |
