@@ -68,10 +68,20 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 
 ## First Coding Phase (June 1, 2020 - June 29, 2020)
 ### Weekly Status Report for Week 1
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Completed Issues [#15](https://github.com/anitab-org/open-source-programs-web/issues/15), [#5](https://github.com/anitab-org/open-source-programs-backend/issues/5) and [#2](https://github.com/anitab-org/open-source-programs-backend/issues/2) <br>2. Working on Issues [#7](https://github.com/anitab-org/open-source-programs-web/issues/7), [#3](https://github.com/anitab-org/open-source-programs-backend/issues/3), [#15](https://github.com/anitab-org/open-source-programs-backend/issues/15) & [#16](https://github.com/anitab-org/open-source-programs-backend/issues/3) <br>3. Updated [Flow Diagram](https://drive.google.com/file/d/1FUEXEA3ygJaIfL7L5regq7DRY3HQZwuy/view?usp=sharing)<br> 4. Read Travis docs and tried writing the `.travis.yml` file along with integration with Newman<br>5. Written Newman tests for API<br>6. Attended office hours of Abha to discuss about a few doubts<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br>None<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>None.<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>None<br><br>
+- **What do you plan to accomplish next week?**<br><br>1. Work on Login endpoint and frontend<br>2. Update `.travis.yml`<br> 3. Attend Team Meetings<br> 4. Attend 1:1 with May and 3:1 with mentors<br><br>
+- **How does your progress compare to your project schedule?**<br><br>Before time<br><br>
+- **Blog post for Week 1:** [Week 1 Blog](https://medium.com/@bguha/gsoc20-coding-phase-week-1-4f0df051fdf1)
+
+##
+### Weekly Status Report for Week 2
 - **What have you accomplished this week (list specific items accomplished)?**
 - **What issues or roadblocks have you encountered this week?**
 - **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 - **Is further assistance necessary to resolve existing issues?**
 - **What do you plan to accomplish next week?** 
 - **How does your progress compare to your project schedule?**
-- **Blog post for Week 1:**
+- **Blog post for Week 2:**
