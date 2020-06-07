@@ -15,11 +15,11 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 |:---------- |:--------------------|:---------------------:|:------------:|
 | Monday     | 2pm-5pm, 10pm-2am<br>8:30pm-9:30pm| Scrum (11pm)<br>Weekly Meeting| Zulip<br>Meet |
 | Tuesday    | 2pm-5pm, 10pm-2am| Scrum (11pm) | Zulip |
-| Wednesday  | 2pm-5pm, 10pm-2am    | Scrum(11pm) | Zulip       |
+| Wednesday  | 2pm-5pm, 10pm-2am<br>10pm-10:30pm   | Scrum(11pm)<br>1:1 with Abha | Zulip<br>Meet |
 | Thursday   | 2pm-5pm, 10pm-2am    | Scrum (11pm) | Zulip       |
-| Friday     | 2pm-5pm, 10pm-2am<br>7:30pm-8pm | Scrum (11pm)<br>Weekly 1:1 with May   | Zulip<br>Meet |
-| Saturday   | 2pm-5pm, 10pm-2am<br>7:30pm-8pm | Wiki (11pm)<br>Weekly 2:1 with Monal & Abha | Zulip<br> Meet |
-| Sunday     | 5pm-8pm, 10pm-12am    | Blog (10pm)             | Zulip<br>Medium  |
+| Friday     | 2pm-5pm, 10pm-2am<br>7:30pm-8pm<br>10pm-10:30pm | Scrum (11pm)<br>1:1 with May <br>1:1 with Siddharth  | Zulip<br>Meet |
+| Saturday   | 2pm-5pm, 10pm-2am<br>8pm-9pm<br> | Blog (10pm), Wiki (11pm)<br>Work Session | Medium, GitHub<br> Meet |
+| Sunday     | 5pm-8pm, 10pm-12am <br>7:30pm-8pm   | --<br>1:1 with Monal           | Zulip<br>Meet  |
 
 ## Community Bonding Period (May 4, 2020 - May 31, 2020)
 ### Weekly Status Report for Week 1
