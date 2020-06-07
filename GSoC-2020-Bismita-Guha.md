@@ -74,7 +74,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Is further assistance necessary to resolve existing issues?**<br><br>None<br><br>
 - **What do you plan to accomplish next week?**<br><br>1. Work on Login endpoint and frontend<br>2. Update `.travis.yml`<br> 3. Attend Team Meetings<br> 4. Attend 1:1 with May and 3:1 with mentors<br><br>
 - **How does your progress compare to your project schedule?**<br><br>Before time<br><br>
-- **Blog post for Week 1:** [Week 1 Blog](https://medium.com/@bguha/gsoc20-coding-phase-week-1-4f0df051fdf1)
+- **Blog post for Week 1:** [Week 1 Blog](https://medium.com/bismita-guha-gsoc20/gsoc20-coding-phase-week-1-4f0df051fdf1?sk=fd760e0519ceedef6819c4239bfa416b)
 
 ##
 ### Weekly Status Report for Week 2
