@@ -78,10 +78,10 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 
 ##
 ### Weekly Status Report for Week 2
-- **What have you accomplished this week (list specific items accomplished)?**
-- **What issues or roadblocks have you encountered this week?**
-- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
-- **Is further assistance necessary to resolve existing issues?**
-- **What do you plan to accomplish next week?** 
-- **How does your progress compare to your project schedule?**
-- **Blog post for Week 2:**
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Worked on reviews in previous PRs<br>2. Made PRs for this week's Issues<br>3. Attended 1:1 with May, Monal, Abha & Siddharth<br>4. Attended Work Session<br>5. Attended Team Building Session<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br>None till now<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>None till now<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>None till now<br><br>
+- **What do you plan to accomplish next week?** <br><br>1. Proceed with Navbar and routing<br>2. Complete confirm mail feature<br>3. Work on dashboard feature<br><br>
+- **How does your progress compare to your project schedule?**<br><br> Done<br><br>
+- **Blog post for Week 2:** In progress
