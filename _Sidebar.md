@@ -1,5 +1,27 @@
-- [Home](https://github.com/anitab-org/open-source-programs-web/wiki)
-- [AnitaB.org](https://anitab.org/)
-- [Fork, Clone, Remote and Pull Request](https://github.com/anitab-org/open-source-programs-web/wiki/Fork,-Clone,-Remote-and-Pull-Request)
-#### GSoC Students
-- [GSoC 2020 Bismita Guha](https://github.com/anitab-org/open-source-programs-web/wiki/GSoC-2020-Bismita-Guha)
+# Open Source Programs Web
+
+* [Home](https://github.com/anitab-org/open-source-programs-web/wiki)
+* [AnitaB.org](https://anitab.org/)
+* [About AnitaB.org Open Source](url)
+* [Getting Started](Getting-Started)
+* How to Contribute
+    * [Commit Message Style Guide](Commit-Message-Style-Guide)
+    * [Test the App](How-to-Test-the-Application)
+    * [Maintainer Guidelines](Maintainer-Guidelines)
+
+**Documentation**
+* [Project Requirements](Project-Requirements)
+* Setup and Install
+   * [Fork, Clone, Remote & Pull Request](https://github.com/anitab-org/open-source-programs-web/wiki/Fork,-Clone,-Remote-and-Pull-Request)
+    * [Open Project on ______](Open-the-Project-in-)
+* [Tech Stack](Tech-Stack)
+* [User Interface Design](User-Interface-Design)
+* Initial Docs
+    * [Backend Documentation](url)
+    * [App Documentation](url)
+* [Main Concepts](Main-Base-Concepts)
+    * [Process Automation](Process-Automation)
+* [Future Ideas](Future-Ideas)
+
+**GSoC Students**
+- [2020 - Bismita Guha](https://github.com/anitab-org/open-source-programs-web/wiki/GSoC-2020-Bismita-Guha)
