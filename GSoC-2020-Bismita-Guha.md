@@ -84,4 +84,24 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Is further assistance necessary to resolve existing issues?**<br><br>None till now<br><br>
 - **What do you plan to accomplish next week?** <br><br>1. Proceed with Navbar and routing<br>2. Complete confirm mail feature<br>3. Work on dashboard feature<br><br>
 - **How does your progress compare to your project schedule?**<br><br> Done<br><br>
-- **Blog post for Week 2:** In progress
+- **Blog post for Week 2:** [Week 2 Blog](https://medium.com/anitab-org-open-source/gsoc20-coding-phase-week-2-6d13932e372f)
+
+##
+### Weekly Status Report for Week 3
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Attended Team Meeting<br>2. Attended 1:1 with May, Monal, Abha & Siddharth<br>3. Attended Work Session<br>4. Worked on issues [#17](https://github.com/anitab-org/open-source-programs-backend/issues/17), [#15](https://github.com/anitab-org/open-source-programs-backend/issues/15), [#7](https://github.com/anitab-org/open-source-programs-web/issues/7), [#16](https://github.com/anitab-org/open-source-programs-web/issues/16), [#17](https://github.com/anitab-org/open-source-programs-web/issues/7)<br>5. Worked on weekly blog<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br>None till now<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>None till now<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>None till now<br><br>
+- **What do you plan to accomplish next week?** <br><br>1. Work on backend form models<br> 2. Work on backend endpoints for creating forms and fields.<br><br>
+- **How does your progress compare to your project schedule?**<br><br> Done<br><br>
+- **Blog post for Week 3:** [Week 3 Blog](https://medium.com/@bguha/gsoc20-coding-phase-week-3-9d084ea55bdc)
+
+##
+### Weekly Status Report for Week 4
+- **What have you accomplished this week (list specific items accomplished)?**
+- **What issues or roadblocks have you encountered this week?**
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+- **Is further assistance necessary to resolve existing issues?**
+- **What do you plan to accomplish next week?** 
+- **How does your progress compare to your project schedule?**
+- **Blog post for Week 4:** --
