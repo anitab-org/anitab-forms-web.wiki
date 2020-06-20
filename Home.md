@@ -14,5 +14,6 @@ The backend of this project can be found [here](https://github.com/anitab-org/op
 ## AnitaB.org Open Source
 [AnitaB.org](https://anitab.org/) works towards increasing diversity in STEM careers and technical fields. AnitaB.org helps women make significant contributions to technical fields. Our programs and awards highlight the accomplishments of women technologists, while our events and communities enable women to establish their peer networks.
 In 1987, computer scientist Anita Borg founded a digital community for women in computing. Today, AnitaB.org works with technologists in more than 80 countries, and partners with academic institutions and Fortune 500 companies worldwide.
-## Contributing to this project
+
+## Contact
 To contribute here or any other projects associated with AnitaB.org checkout [our Zulip space](https://anitab-org.zulipchat.com/).
