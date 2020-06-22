@@ -31,7 +31,8 @@ If the changes made in a commit are complex, they should be explained in the com
 
 When writing a body, the blank line between the title and the body is required and you should limit the length of each line to no more than 72 characters.
 
-**Examples**
+### Examples
+
 Without body
 ```
 docs: update screenshots in the documentation
