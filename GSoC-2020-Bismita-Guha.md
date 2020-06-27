@@ -98,10 +98,12 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 
 ##
 ### Weekly Status Report for Week 4
-- **What have you accomplished this week (list specific items accomplished)?**
-- **What issues or roadblocks have you encountered this week?**
-- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
-- **Is further assistance necessary to resolve existing issues?**
-- **What do you plan to accomplish next week?** 
-- **How does your progress compare to your project schedule?**
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Worked on PRs [#32](https://github.com/anitab-org/open-source-programs-web/pull/32), [#35](https://github.com/anitab-org/open-source-programs-web/pull/35), [#27](https://github.com/anitab-org/open-source-programs-backend/pull/27) & [#25](https://github.com/anitab-org/open-source-programs-backend/pull/25)<br>2. Worked on reviews by mentors on Previous PRs<br>3. Attended Team Meeting for OSP<br>4. Attended Work Session with Abha and Siddharth<br>5. Attended 1:1 with Abha, Siddharth & Monal<br>6. Worked on Weekly Blog<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br> Previous reviews<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>No<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>No<br><br>
+- **What do you plan to accomplish next week?** <br><br>1. Start working on Phase 2 issues<br>2. Work on mentor reviews and plan further work accordingly<br><br>
+- **How does your progress compare to your project schedule?**<br><br>On time.<br><br>
 - **Blog post for Week 4:** --
+
+##
