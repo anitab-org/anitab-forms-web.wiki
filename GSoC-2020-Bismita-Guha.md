@@ -106,7 +106,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **How does your progress compare to your project schedule?**<br><br>On time.<br><br>
 - **Blog post for Week 4:** [Week 4 Blog](https://medium.com/anitab-org-open-source/form-validations-in-reactjs-4838ce32bd83?source=friends_link&sk=47929a600e688ad74dc12694703b1969)
 
-## Second Coding Phase (June 1, 2020 - June 29, 2020)
+## Second Coding Phase (June 30, 2020 - July 27, 2020)
 ### Weekly Status Report for Week 5
 - **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Worked on PRs [#28](https://github.com/anitab-org/open-source-programs-backend/pull/28), [#35](https://github.com/anitab-org/open-source-programs-web/pull/35) & [#36](https://github.com/anitab-org/open-source-programs-web/pull/36)<br>2. Work ongoing on issue [#19](https://github.com/anitab-org/open-source-programs-web/issues/19)<br>3. Attended 1:1 with May, Monal, Abha & Siddharth<br>4. Attended Work Session with Mentors<br>Attended Team Meeting for OSP<br>5. Sped up the work on the Documentation<br>6. Attended extra meeting with Monal and Abha<br>7. Fill in First evaluation<br><br>
 - **What issues or roadblocks have you encountered this week?**<br><br> Faced Power cut problems, more than usual<br><br>
