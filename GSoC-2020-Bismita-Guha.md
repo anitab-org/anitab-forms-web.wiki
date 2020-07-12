@@ -1,5 +1,5 @@
 # Bismita Guha
-I plan to work on the backend and frontend of Open Source Programs in this GSoC period. My mentors are [Maybelline Burgos](https://github.com/mayburgos), [Monal Shadi](https://github.com/Monal5031) and [Abha Wadjikar](https://github.com/abha224). Checkout the [backend repo](https://github.com/anitab-org/open-source-programs-backend).
+I plan to work on the backend and frontend of Open Source Programs in this GSoC period. My mentors are [Maybelline Burgos](https://github.com/mayburgos), [Monal Shadi](https://github.com/Monal5031), [Abha Wadjikar](https://github.com/abha224) and [Siddharth Venu](https://github.com/sidvenu). Checkout the [backend repo](https://github.com/anitab-org/open-source-programs-backend).
 ## Short Bio
 I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I have a keen interest in Software Development, with a background of UI/UX and Graphic Design. My hobbies are swimming, listening to music, watching movies and web-series. Open Source contributions have helped me learn a lot.
 ## Profile Links
@@ -114,4 +114,16 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Is further assistance necessary to resolve existing issues?**<br><br> No.<br><br>
 - **What do you plan to accomplish next week?**<br><br> 1. Complete my work on the form and fields frontend & backend with permissions and proper APIs<br>2. Work on the Wiki Documentation<br>3. Attend Meetings<br><br>
 - **How does your progress compare to your project schedule?**<br><br>On time<br><br>
-- **Blog post for Week 5:** --
+- **Blog post for Week 5:** [Week 5 Blog](https://medium.com/anitab-org-open-source/working-with-multiple-serializers-76858c07e50d?source=friends_link&sk=6bba28710b636741022d76faae7a5559)
+
+##
+### Weekly Status Report for Week 6
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Worked on PRs [#28](https://github.com/anitab-org/open-source-programs-backend/pull/28), [#39](https://github.com/anitab-org/open-source-programs-web/pull/39) & [#40](https://github.com/anitab-org/open-source-programs-web/pull/40)<br>2. Worked on issues [#12](https://github.com/anitab-org/open-source-programs-web/issues/12), [#13](https://github.com/anitab-org/open-source-programs-web/issues/13) & [#8](https://github.com/anitab-org/open-source-programs-backend/issues/8)<br>3. Attended Team Meeting and Work Session<br>4. Attended 1:1 with May, Monal, Abha & Siddharth<br>5. Worked on Documentation<br>6. Created issues for the community<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br>Power cut for 2 days slowed down my pace, but by end of the week I am back on track<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>Not to that extent<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>No<br><br>
+- **What do you plan to accomplish next week?**<br><br>1. Work on the AWS scripts<br>2. Work on Documentation<br>3. Attend Meetings<br><br>
+- **How does your progress compare to your project schedule?**<br><br>On time<br><br>
+- **Blog post for Week 6:** --
+
+##
