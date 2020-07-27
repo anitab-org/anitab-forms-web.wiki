@@ -15,6 +15,7 @@
    * [Fork, Clone, Remote & Pull Request](https://github.com/anitab-org/open-source-programs-web/wiki/Fork,-Clone,-Remote-and-Pull-Request)
     * [Open Project on ______](Open-the-Project-in-)
 * [Tech Stack](Tech-Stack)
+* [Coding Standards](Coding-Standards)
 * [User Interface Design](User-Interface-Design)
 * Initial Docs
     * [Backend Documentation](url)
