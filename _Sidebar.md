@@ -3,7 +3,7 @@
 * [Home](https://github.com/anitab-org/open-source-programs-web/wiki)
 * [AnitaB.org](https://anitab.org/)
 * [About AnitaB.org Open Source](url)
-* [Getting Started](Getting-Started)
+* [Getting Started](https://github.com/anitab-org/open-source-programs-backend/wiki/Getting-Started)
 * How to Contribute
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
     * [Test the App](How-to-Test-the-Application)
