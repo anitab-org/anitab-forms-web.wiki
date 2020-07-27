@@ -3,6 +3,8 @@ If you want to implement one of these ideas feel free to start a discussion abou
 
 | Idea                                                  | Description                                                                                                                                                                                                         |
 |-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| mobile app?                    | create an adroid app                        |
+| cross-platform app                   | Create an app functional on devices with different operating systems. You may use Flutter or React-Native                        |
 | tags                    | an option to create tags on forms and be able to search by tags    |
+| Notifications                    | notify the user on getting accepted, rejected or waitlisted    |
+| Approval of Admins               | feature to add approval whenever anyone signs-up as an admin, because we cannot allow admin access across the app to everyone   |
 
