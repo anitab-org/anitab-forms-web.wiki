@@ -105,6 +105,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **What do you plan to accomplish next week?** <br><br>1. Start working on Phase 2 issues<br>2. Work on mentor reviews and plan further work accordingly<br><br>
 - **How does your progress compare to your project schedule?**<br><br>On time.<br><br>
 - **Blog post for Week 4:** [Week 4 Blog](https://medium.com/anitab-org-open-source/form-validations-in-reactjs-4838ce32bd83?source=friends_link&sk=47929a600e688ad74dc12694703b1969)
+<hr>
 
 ## Second Coding Phase (June 30, 2020 - July 27, 2020)
 ### Weekly Status Report for Week 5
@@ -124,6 +125,46 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Is further assistance necessary to resolve existing issues?**<br><br>No<br><br>
 - **What do you plan to accomplish next week?**<br><br>1. Work on the AWS scripts<br>2. Work on Documentation<br>3. Attend Meetings<br><br>
 - **How does your progress compare to your project schedule?**<br><br>On time<br><br>
-- **Blog post for Week 6:** --
+- **Blog post for Week 6:** [Week 6 Blog](https://medium.com/anitab-org-open-source/redux-state-management-for-different-request-methods-fc1f29a82d3a)
 
 ##
+### Weekly Status Report for Week 7
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Worked on reviews by mentors<br>2. Attended Team Meeting and Work Session<br>3. Attended 1:1 with May, Monal, Abha & Siddharth<br>4. Worked on Documentation<br>5. Created issues for the community<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br>No<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>No<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>No<br><br>
+- **What do you plan to accomplish next week?**<br><br>1. Work on the view form feature<br>2. Work on Documentation<br>3. Attend Meetings<br><br>
+- **How does your progress compare to your project schedule?**<br><br>Delayed<br><br>
+- **Blog post for Week 7:** [Week 7 Blog](https://medium.com/anitab-org-open-source/more-into-redux-e0b1f8e26867)
+
+##
+### Weekly Status Report for Week 8
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Worked on PRs [#39](https://github.com/anitab-org/open-source-programs-web/pull/39), [#40](https://github.com/anitab-org/open-source-programs-web/pull/40) & [#29](https://github.com/anitab-org/open-source-programs-backend/pull/29)<br>2. Attended Team Meeting and Work Session<br>3. Attended 1:1 with May, Monal, Abha & Siddharth<br>4. Worked on Documentation<br>5. Created issues for the community<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br>College Internship verification was ongoing<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>Yes, intern season is ongoing so slight delay in work<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>No<br><br>
+- **What do you plan to accomplish next week?**<br><br>1. Work on the filling form feature<br>2. Work on Documentation<br>3. Attend Meetings<br><br>
+- **How does your progress compare to your project schedule?**<br><br>On time<br><br>
+- **Blog post for Week 8:** [Week 8 Blog](https://medium.com/anitab-org-open-source/experimenting-with-django-f5bc4d563996)
+<hr>
+
+## Third Coding Phase (July 28, 2020 - August 24, 2020)
+### Weekly Status Report for Week 9
+- **What have you accomplished this week (list specific items accomplished)?**<br><br>1. Worked on PRs [#41](https://github.com/anitab-org/open-source-programs-web/pull/41) & [#31](https://github.com/anitab-org/open-source-programs-backend/pull/31)<br>2. Worked on Issues[#11](https://github.com/anitab-org/open-source-programs-backend/issues/11), [#12](https://github.com/anitab-org/open-source-programs-backend/issues/12), [#8](https://github.com/anitab-org/open-source-programs-web/issues/8), [](https://github.com/anitab-org/open-source-programs-web/issues/9) & [#10](https://github.com/anitab-org/open-source-programs-web/issues/10)<br>3. Attended Team Meeting and Work Session<br>4. Attended 1:1 with May, Monal, Abha & Siddharth<br>5. Worked on Documentation<br>6. Created issues for the community<br><br>
+- **What issues or roadblocks have you encountered this week?**<br><br>College Internship verification was ongoing<br><br>
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br><br>Yes, intern season is ongoing so slight delay in work<br><br>
+- **Is further assistance necessary to resolve existing issues?**<br><br>No<br><br>
+- **What do you plan to accomplish next week?**<br><br>1. Work on the filling form feature<br>2. Work on Documentation<br>3. Attend Meetings<br><br>
+- **How does your progress compare to your project schedule?**<br><br>On time<br><br>
+- **Blog post for Week 9:** --
+
+##
+### Weekly Status Report for Week 10
+- **What have you accomplished this week (list specific items accomplished)?**
+- **What issues or roadblocks have you encountered this week?**
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+- **Is further assistance necessary to resolve existing issues?**
+- **What do you plan to accomplish next week?**
+- **How does your progress compare to your project schedule?**
+- **Blog post for Week 10:** --
+
