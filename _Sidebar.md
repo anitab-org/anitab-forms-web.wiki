@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/anitab-org/open-source-programs-web/wiki)
 * [AnitaB.org](https://anitab.org/)
-* [About AnitaB.org Open Source](url)
+* [About AnitaB.org Open Source](https://github.com/anitab-org/open-source-programs-web/wiki/About-AnitaB.org-Open-Source)
 * [Getting Started](https://github.com/anitab-org/open-source-programs-backend/wiki/Getting-Started)
 * How to Contribute
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
