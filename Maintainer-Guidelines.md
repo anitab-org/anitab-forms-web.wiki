@@ -11,5 +11,5 @@ Make sure contributors are respecting the Contribution Guidelines. If they don't
 ## Merging PRs
 TL;DR:
 
-- Select **Squash and Merg**.
-- Edit commit if necessary to follow our [style guide](https://github.com/anitab-org/open-source-programs-web/wiki/Commit-Message-Style-Guide) and leave the PR id in the message.
+- Select **Squash and Merge**.
+- Edit commit if necessary to follow our [Commit Message style guide](https://github.com/anitab-org/open-source-programs-web/wiki/Commit-Message-Style-Guide) and leave the PR id in the message.
