@@ -156,7 +156,7 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Is further assistance necessary to resolve existing issues?**<br><br>No<br><br>
 - **What do you plan to accomplish next week?**<br><br>1. Work on the filling form feature<br>2. Work on Documentation<br>3. Attend Meetings<br><br>
 - **How does your progress compare to your project schedule?**<br><br>On time<br><br>
-- **Blog post for Week 9:** --
+- **Blog post for Week 9:** [Week 9 Blog](https://medium.com/anitab-org-open-source/why-prefer-server-side-rendering-157b4ad41e45)
 
 ##
 ### Weekly Status Report for Week 10
@@ -166,5 +166,25 @@ I am a sophomore in IIT Roorkee, doing my majors in Metallurgical Engineering. I
 - **Is further assistance necessary to resolve existing issues?**
 - **What do you plan to accomplish next week?**
 - **How does your progress compare to your project schedule?**
-- **Blog post for Week 10:** --
+- **Blog post for Week 10:** [Week 10 Blog](https://medium.com/anitab-org-open-source/uploading-files-to-aws-using-reactjs-9f3f85c0135d)
+
+##
+### Weekly Status Report for Week 11
+- **What have you accomplished this week (list specific items accomplished)?**
+- **What issues or roadblocks have you encountered this week?**
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+- **Is further assistance necessary to resolve existing issues?**
+- **What do you plan to accomplish next week?**
+- **How does your progress compare to your project schedule?**
+- **Blog post for Week 11:** [Week 11 Blog](https://medium.com/anitab-org-open-source/why-contribute-to-open-source-af5bc966e295)
+
+##
+### Weekly Status Report for Week 12
+- **What have you accomplished this week (list specific items accomplished)?**
+- **What issues or roadblocks have you encountered this week?**
+- **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+- **Is further assistance necessary to resolve existing issues?**
+- **What do you plan to accomplish next week?**
+- **How does your progress compare to your project schedule?**
+- **Blog post for Week 12:** [Winding up GSoC](https://medium.com/anitab-org-open-source/winding-up-gsoc20-89203bbf85e4)
 
