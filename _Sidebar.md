@@ -12,14 +12,14 @@
 **Documentation**
 * [Project Requirements](https://docs.google.com/document/d/1xl9F5kMZrKo4mNhnP0SKpk7WkQc8PLca1ym7EZMpjSc/edit)
 * Setup and Install
-   * [Fork, Clone, Remote & Pull Request](https://github.com/anitab-org/open-source-programs-web/wiki/Fork,-Clone,-Remote-and-Pull-Request)
+    * [Fork, Clone, Remote & Pull Request](https://github.com/anitab-org/open-source-programs-web/wiki/Fork,-Clone,-Remote-and-Pull-Request)
     * [Open Project on ______](Open-the-Project-in-)
+    * [Export Environment Variables](Export-Environment-Variables)
 * [Tech Stack](Tech-Stack)
 * [Coding Standards](Coding-Standards)
 * [User Interface Design](User-Interface-Design)
 * Initial Docs
     * [Backend Documentation](https://documenter.getpostman.com/view/11324046/Szzoaw1q)
-    * [App Documentation](url)
 * [Main Concepts](https://github.com/anitab-org/open-source-programs-backend/wiki/Main-Base-Concepts)
     * [Process Automation](https://github.com/anitab-org/open-source-programs-backend/wiki/Process-Automation)
 * [Future Ideas](Future-Ideas)
