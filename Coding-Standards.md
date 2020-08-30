@@ -6,8 +6,9 @@ We follow the Comments guidelines from [this style guide]().
 
 ### Code Formatter
 
-We use [Prettier](https://prettier.io/playground/) to help with code readibility.
+We use [Prettier](https://prettier.io/playground/) to help with code readability.
 
 ### Another Example of Coding Standard
 
-Example here.
+Use the [Semantic UI Library](https://react.semantic-ui.com/) to import components as much as you can. Try and refrain from using basic HTML elements, unless they are really necessary. Keep `actions/`, `reducers/`, `styles/` and `components/` in separate directories already present.
+
