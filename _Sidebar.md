@@ -21,7 +21,8 @@
 * Initial Docs
     * [Backend Documentation](https://documenter.getpostman.com/view/11324046/Szzoaw1q)
 * [Main Concepts](https://github.com/anitab-org/open-source-programs-backend/wiki/Main-Base-Concepts)
-    * [Process Automation](https://github.com/anitab-org/open-source-programs-backend/wiki/Process-Automation)
+    * [Forms](https://github.com/anitab-org/open-source-programs-backend/wiki/Forms)
+    * [Automation and Filtering](https://github.com/anitab-org/open-source-programs-backend/wiki/Automation-and-Filtering)
 * [Future Ideas](Future-Ideas)
 
 **GSoC Students**
