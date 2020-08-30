@@ -13,7 +13,6 @@
 * [Project Requirements](https://docs.google.com/document/d/1xl9F5kMZrKo4mNhnP0SKpk7WkQc8PLca1ym7EZMpjSc/edit)
 * Setup and Install
     * [Fork, Clone, Remote & Pull Request](https://github.com/anitab-org/open-source-programs-web/wiki/Fork,-Clone,-Remote-and-Pull-Request)
-    * [Open Project on ______](Open-the-Project-in-)
     * [Export Environment Variables](Export-Environment-Variables)
 * [Tech Stack](Tech-Stack)
 * [Coding Standards](Coding-Standards)
