@@ -8,6 +8,7 @@
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
     * [Test the App](How-to-Test-the-Application)
     * [Maintainer Guidelines](Maintainer-Guidelines)
+    * [Design Guideline](Design-Contribution-Guideline)
 
 **Documentation**
 * [Project Requirements](https://docs.google.com/document/d/1xl9F5kMZrKo4mNhnP0SKpk7WkQc8PLca1ym7EZMpjSc/edit)
